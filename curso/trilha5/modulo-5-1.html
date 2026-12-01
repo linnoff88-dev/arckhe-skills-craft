@@ -2,12 +2,13 @@
 
 <html class="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>5.1 — Quando vale uma skill (e os anti-padrões) | Criando Skills</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
@@ -37,11 +38,11 @@
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(180,83,9,.12); }
     html:not(.dark) .bg-teal-500\/20 { background-color: rgba(13,148,136,.12); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
@@ -74,9 +75,9 @@
 /* Viewport meta (se não existir) */
 
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha5/modulo-5-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha5/modulo-5-1.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-skills-craft/arckhe-/curso/trilha5/modulo-5-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skills-craft/arckhe-/en/curso/trilha5/modulo-5-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skills-craft/arckhe-/es/curso/trilha5/modulo-5-1.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha5/modulo-5-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha5/modulo-5-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha5/modulo-5-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha5/modulo-5-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
@@ -212,7 +213,7 @@
 <!-- ramo SIM -> CLAUDE.md -->
 <line filter="url(#g31)" stroke="#14b8a6" stroke-width="2" x1="290" x2="130" y1="68" y2="120"></line>
 <text fill="#9ca3af" font-size="12" text-anchor="middle" x="190" y="100">SIM</text>
-<rect fill="#38bdf8" fill-opacity="0.12" filter="url(#g31)" height="44" rx="10" stroke="#38bdf8" stroke-width="2" width="180" x="40" y="120"></rect>
+<rect fill="#697B93" fill-opacity="0.12" filter="url(#g31)" height="44" rx="10" stroke="#697B93" stroke-width="2" width="180" x="40" y="120"></rect>
 <text fill="#7dd3fc" font-size="13" text-anchor="middle" x="130" y="147">CLAUDE.md (regra global)</text>
 <!-- ramo NêO -->
 <line filter="url(#g31)" stroke="#14b8a6" stroke-width="2" x1="390" x2="500" y1="68" y2="120"></line>
@@ -223,7 +224,7 @@
 <!-- conexêo SIM -> MCP -->
 <line filter="url(#g31)" stroke="#14b8a6" stroke-width="2" x1="470" x2="360" y1="168" y2="220"></line>
 <text fill="#9ca3af" font-size="12" text-anchor="middle" x="395" y="200">SIM</text>
-<rect fill="#38bdf8" fill-opacity="0.12" filter="url(#g31)" height="44" rx="10" stroke="#38bdf8" stroke-width="2" width="180" x="270" y="220"></rect>
+<rect fill="#697B93" fill-opacity="0.12" filter="url(#g31)" height="44" rx="10" stroke="#697B93" stroke-width="2" width="180" x="270" y="220"></rect>
 <text fill="#7dd3fc" font-size="13" text-anchor="middle" x="360" y="247">MCP (servidor/API)</text>
 <!-- conexêo NêO -->
 <line filter="url(#g31)" stroke="#14b8a6" stroke-width="2" x1="540" x2="600" y1="168" y2="220"></line>
@@ -234,7 +235,7 @@
 <!-- subagente -->
 <line filter="url(#g31)" stroke="#14b8a6" stroke-width="2" x1="540" x2="450" y1="268" y2="312"></line>
 <text fill="#9ca3af" font-size="12" text-anchor="middle" x="510" y="298">SIM</text>
-<rect fill="#38bdf8" fill-opacity="0.12" filter="url(#g31)" height="40" rx="10" stroke="#38bdf8" stroke-width="2" width="170" x="360" y="312"></rect>
+<rect fill="#697B93" fill-opacity="0.12" filter="url(#g31)" height="40" rx="10" stroke="#697B93" stroke-width="2" width="170" x="360" y="312"></rect>
 <text fill="#7dd3fc" font-size="13" text-anchor="middle" x="445" y="337">Subagente</text>
 <!-- skill -->
 <line filter="url(#g31)" stroke="#14b8a6" stroke-width="2" x1="620" x2="620" y1="268" y2="312"></line>

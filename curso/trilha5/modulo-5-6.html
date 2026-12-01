@@ -2,12 +2,13 @@
 
 <html class="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>5.6 — Regras 2026: a skill para os modelos 5.5 | Criando Skills</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
@@ -37,11 +38,11 @@
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(180,83,9,.12); }
     html:not(.dark) .bg-teal-500\/20 { background-color: rgba(13,148,136,.12); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
@@ -74,9 +75,9 @@
 /* Viewport meta (se não existir) */
 
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-6.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha5/modulo-5-6.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha5/modulo-5-6.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-skills-craft/arckhe-/curso/trilha5/modulo-5-6.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skills-craft/arckhe-/en/curso/trilha5/modulo-5-6.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skills-craft/arckhe-/es/curso/trilha5/modulo-5-6.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha5/modulo-5-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha5/modulo-5-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha5/modulo-5-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha5/modulo-5-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
@@ -162,16 +163,16 @@
 <svg aria-label="Três graus de liberdade: alto como campo aberto, médio como trilha com modelo, baixo como ponte estreita com script exato" class="w-full h-auto my-6" role="img" viewbox="0 0 600 210">
 <defs><filter id="g56"><fegaussianblur result="b" stddeviation="2.5"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
 <rect fill="#14b8a6" fill-opacity="0.08" filter="url(#g56)" height="150" rx="14" stroke="#14b8a6" stroke-width="2" width="180" x="10" y="20"></rect>
-<rect fill="#38bdf8" fill-opacity="0.08" filter="url(#g56)" height="150" rx="14" stroke="#38bdf8" stroke-width="2" width="180" x="210" y="20"></rect>
+<rect fill="#697B93" fill-opacity="0.08" filter="url(#g56)" height="150" rx="14" stroke="#697B93" stroke-width="2" width="180" x="210" y="20"></rect>
 <rect fill="#14b8a6" fill-opacity="0.16" filter="url(#g56)" height="150" rx="14" stroke="#14b8a6" stroke-width="2" width="180" x="410" y="20"></rect>
-<path d="M30 130 Q 70 60 100 110 T 170 80" fill="none" stroke="#38bdf8" stroke-dasharray="5 5" stroke-width="2"></path>
+<path d="M30 130 Q 70 60 100 110 T 170 80" fill="none" stroke="#697B93" stroke-dasharray="5 5" stroke-width="2"></path>
 <path d="M40 140 Q 90 120 120 70 T 170 120" fill="none" stroke="#14b8a6" stroke-dasharray="5 5" stroke-width="2"></path>
-<line stroke="#38bdf8" stroke-width="2" x1="230" x2="370" y1="120" y2="120"></line>
-<line stroke="#38bdf8" stroke-width="2" x1="230" x2="370" y1="80" y2="80"></line>
+<line stroke="#697B93" stroke-width="2" x1="230" x2="370" y1="120" y2="120"></line>
+<line stroke="#697B93" stroke-width="2" x1="230" x2="370" y1="80" y2="80"></line>
 <path d="M240 100 Q 300 88 360 102" fill="none" stroke="#14b8a6" stroke-width="2"></path>
 <line stroke="#14b8a6" stroke-width="2" x1="430" x2="570" y1="92" y2="92"></line>
 <line stroke="#14b8a6" stroke-width="2" x1="430" x2="570" y1="108" y2="108"></line>
-<line filter="url(#g56)" stroke="#38bdf8" stroke-width="3" x1="430" x2="570" y1="100" y2="100"></line>
+<line filter="url(#g56)" stroke="#697B93" stroke-width="3" x1="430" x2="570" y1="100" y2="100"></line>
 <text fill="#5eead4" font-size="16" font-weight="700" text-anchor="middle" x="100" y="50">ALTO</text>
 <text fill="#7dd3fc" font-size="16" font-weight="700" text-anchor="middle" x="300" y="50">MÉDIO</text>
 <text fill="#5eead4" font-size="16" font-weight="700" text-anchor="middle" x="500" y="50">BAIXO</text>
@@ -295,7 +296,7 @@ hooks:
 <defs><filter id="g56b"><fegaussianblur result="b" stddeviation="2.5"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
 <rect fill="#1f2937" height="44" rx="10" stroke="#4b5563" stroke-width="1.5" width="560" x="20" y="30"></rect>
 <rect fill="#14b8a6" fill-opacity="0.25" filter="url(#g56b)" height="44" rx="10" stroke="#14b8a6" stroke-width="2" width="250" x="20" y="30"></rect>
-<line stroke="#38bdf8" stroke-dasharray="4 4" stroke-width="2" x1="270" x2="270" y1="18" y2="86"></line>
+<line stroke="#697B93" stroke-dasharray="4 4" stroke-width="2" x1="270" x2="270" y1="18" y2="86"></line>
 <text fill="#5eead4" font-size="14" font-weight="700" text-anchor="middle" x="145" y="57">regras críticas</text>
 <text fill="#9ca3af" font-size="14" text-anchor="middle" x="425" y="57">detalhe, exemplos</text>
 <text fill="#7dd3fc" font-size="13" text-anchor="middle" x="270" y="106">5.000 tokens</text>
@@ -405,7 +406,7 @@ If step 4 fails on the total, go back to step 2.</pre>
 <div class="flex items-start space-x-4"><span class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold flex items-center justify-center">4</span><div><h4 class="font-semibold text-white">Teste com e sem</h4><p class="text-neutral-400 text-sm">Antes de apagar uma linha, rode a skill com e sem ela. Regra que precisa valer sempre vai para hook.</p></div></div>
 </div>
 <div class="flex flex-col sm:flex-row justify-start gap-3">
-<a class="px-5 py-3 bg-teal-600 hover:bg-teal-500 text-white rounded-lg font-semibold transition-colors text-center" href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank">Guia do auditar-skills →</a>
+<a class="px-5 py-3 bg-teal-600 hover:bg-teal-500 text-white rounded-lg font-semibold transition-colors text-center" href="https://linnoff88-dev.github.io/arckhe-skills-craft/guia/" target="_blank">Guia do auditar-skills →</a>
 <a class="px-5 py-3 bg-dark-700 hover:bg-dark-600 text-neutral-300 rounded-lg font-semibold transition-colors text-center" href="https://github.com/linnoff88-dev/auditar-skills" target="_blank">Repositório no GitHub</a>
 </div>
 </section>

@@ -16,7 +16,7 @@ Você (subagente) vai construir páginas HTML de UMA trilha deste curso. Siga es
 | T3 | trilha3 | Anatomia de uma Skill | purple | text-purple-400 / bg-purple-500/20 / border-purple-500/30 / from-purple-900/30 |
 | T4 | trilha4 | Como Criar (o loop) | amber | text-amber-400 / bg-amber-500/20 / border-amber-500/30 / from-amber-900/30 |
 | T5 | trilha5 | O Que Pensar | teal | text-teal-400 / bg-teal-500/20 / border-teal-500/30 / from-teal-900/30 |
-| botêo "próximo" usa a cor da PRÓXIMA trilha. Cor secundária dos SVGs = ciano `#38bdf8`. |
+| botêo "próximo" usa a cor da PRÓXIMA trilha. Cor secundária dos SVGs = ciano `#697B93`. |
 
 ## Regras OBRIGATÓRIAS (checklist ARCKHÉ)
 1. Botões de açêo alinhados à ESQUERDA: `flex justify-start`.
@@ -82,9 +82,9 @@ Você (subagente) vai construir páginas HTML de UMA trilha deste curso. Siga es
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(180,83,9,.12); }
     html:not(.dark) .bg-teal-500\/20 { background-color: rgba(13,148,136,.12); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-primary { color: #AA85B1; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #AA85B1; }
     html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
     html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
@@ -282,7 +282,7 @@ SVG ilustrativo (≥1 por módulo, inline, no meio do conteúdo):
 ```html
   <svg viewBox="0 0 600 200" role="img" aria-label="{descriçêo}" class="w-full h-auto my-6">
     <defs><filter id="g{N}{Y}"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-    <!-- formas com fill/stroke da cor da trilha (ex emerald #10b981, blue #3b82f6, purple #a855f7, amber #f59e0b, teal #14b8a6) + ciano #38bdf8; opacity baixa nos fills; filter glow nas linhas -->
+    <!-- formas com fill/stroke da cor da trilha (ex emerald #10b981, blue #3b82f6, purple #a855f7, amber #f59e0b, teal #14b8a6) + ciano #697B93; opacity baixa nos fills; filter glow nas linhas -->
   </svg>
 ```
 Resumo + nav (fim):

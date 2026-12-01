@@ -1,64 +1,53 @@
-ï»¿# Criando Agent Skills ê¢â¬â Do CatêÂ¡logo êÂ  Sua Primeira Skill
+[![arckhe-skills-craft — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skills-craft/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Criando Agent Skills — Do Catálogo à Sua Primeira Skill
 
+Curso **data-driven** sobre Agent Skills, no formato [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-skills-craft).
+Em vez de teoria solta, parte de uma **análise real de 39.366 skills** coletadas do [skills.sh](https://skills.sh).
 
-Curso **data-driven** sobre Agent Skills, no formato [ARCKHÉ AI](https://ARCKHÉ AI).
-Em vez de teoria solta, parte de uma **anêÂ¡lise real de 39.366 skills** coletadas do [skills.sh](https://skills.sh).
-
-ê°Å¸ââ **Curso publicado:** https://linnoff88-dev.github.io/arckhe-/
+🔗 **Curso publicado:** https://linnoff88-dev.github.io/arckhe-skills-craft/
 
 ## O que tem aqui
 
-| Caminho | O que êÂ© |
+| Caminho | O que é |
 |---|---|
 | `index.html` | Landing do curso |
-| `curso/trilha1..5/` | 5 trilhas êâ (êÂ­ndice + 5 mêÂ³dulos) + mêÂ³dulo 5.6 (Regras 2026) = 31 pêÂ¡ginas. Cada trilha fecha com ê¢Â­Â As Melhores êÂ· ê°Å¸âºÂ ê¯Â¸Â Como Criar êÂ· ê°Å¸Å¡â¬ Dicas AvanêÂ§adas |
+| `curso/trilha1..5/` | 5 trilhas × (índice + 5 módulos) + módulo 5.6 (Regras 2026) = 31 páginas. Cada trilha fecha com ⭐ As Melhores · 🛠️ Como Criar · 🚀 Dicas Avançadas |
 | `data/` | Dataset coletado do skills.sh (metadados das 39k skills, grupos, stats) |
 | `corpus/examples/` | 25 arquivos `SKILL.md` reais das melhores skills (1 a 2 por grupo) |
-| `BUILD-SPEC.md` | Spec de design usado para gerar as pêÂ¡ginas no padrêÂ£o ARCKHÉ |
+| `BUILD-SPEC.md` | Spec de design usado para gerar as páginas no padrão ARCKHÉ AI |
 
 ## As 5 trilhas
 
-1. ê°Å¸ÅÂ **Panorama do Ecossistema** ê¢â¬â o que êÂ© uma skill, por que o formato venceu, o mapa do skills.sh.
-2. ê¢Â­Â **Qualidade & As Melhores** ê¢â¬â como ler sinais de qualidade e vitrine das melhores por grupo.
-3. ê°Å¸Â§Â¬ **Anatomia de uma Skill** ê¢â¬â SKILL.md por dentro, progressive disclosure, a description que dispara.
-4. ê°Å¸âºÂ ê¯Â¸Â **Como Criar (o loop)** ê¢â¬â do intent ao draft, e o loop testarê¢â âavaliarê¢â âiterar.
-5. ê°Å¸Â§Â  **O Que Pensar** ê¢â¬â quando vale uma skill, anti-padrêÂµes, publicar/versionar/medir.
+1. 🌍 **Panorama do Ecossistema** — o que é uma skill, por que o formato venceu, o mapa do skills.sh.
+2. ⭐ **Qualidade & As Melhores** — como ler sinais de qualidade e vitrine das melhores por grupo.
+3. 🧬 **Anatomia de uma Skill** — SKILL.md por dentro, progressive disclosure, a description que dispara.
+4. 🛠️ **Como Criar (o loop)** — do intent ao draft, e o loop testar→avaliar→iterar.
+5. 🧠 **O Que Pensar** — quando vale uma skill, anti-padrões, publicar/versionar/medir.
 
 ## Os dados (`data/`)
 
-- `skills-index.json` ê¢â¬â as 39.366 skills (id, name, installs, source, group).
-- `sources.json` ê¢â¬â 5.075 repositêÂ³rios fonte com contagem.
-- `by-group-top30.json` ê¢â¬â top 30 por grupo.
-- `selection-details.json` ê¢â¬â 177 skills top com a `description` real.
-- `stats.json` ê¢â¬â estatêÂ­sticas agregadas (lei de potêÂªncia, distribuiêÂ§êÂ£o, volume por grupo).
+- `skills-index.json` — as 39.366 skills (id, name, installs, source, group).
+- `sources.json` — 5.075 repositórios fonte com contagem.
+- `by-group-top30.json` — top 30 por grupo.
+- `selection-details.json` — 177 skills top com a `description` real.
+- `stats.json` — estatísticas agregadas (lei de potência, distribuição, volume por grupo).
 
-### NêÂºmeros-chave
-- **39.366** skills êÂ· **5.075** repos êÂ· **53,9M** instalaêÂ§êÂµes somadas êÂ· **16** grupos.
-- Lei de potêÂªncia: **60,2%** têÂªm <100 installs; sêÂ³ **0,3% (131)** passam de 100k.
+### Números-chave
+- **39.366** skills · **5.075** repos · **53,9M** instalações somadas · **16** grupos.
+- Lei de potência: **60,2%** têm <100 installs; só **0,3% (131)** passam de 100k.
 - As **100 mais instaladas** concentram **43,7%** de todos os installs.
 
-> Coleta via API pêÂºblica do skills.sh (`/api/search`) + `raw.githubusercontent` para os `SKILL.md`. Snapshot de 2026-06.
+> Coleta via API pública do skills.sh (`/api/search`) + `raw.githubusercontent` para os `SKILL.md`. Snapshot de 2026-06.
 
 ---
 
-Feito para o portal [ARCKHÉ AI](https://ARCKHÉ AI) êÂ· 2026
+Feito para o portal [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-skills-craft) · 2026
 
-<!-- ARCKHÉ-backlink:v1 -->
+<!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/132-criando-agent-skills-do-catalogo-a-sua-primeira-skill/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-skills-craft/cursos/132-criando-agent-skills-do-catalogo-a-sua-primeira-skill/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-skills-craft/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-skills-craft/cursos/)
+<!-- /arckhe-backlink:v1 -->

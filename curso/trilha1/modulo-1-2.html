@@ -2,12 +2,13 @@
 
 <html class="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>1.2 — O mapa do skills.sh | Criando Skills</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
@@ -37,11 +38,11 @@
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(180,83,9,.12); }
     html:not(.dark) .bg-teal-500\/20 { background-color: rgba(13,148,136,.12); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
@@ -74,9 +75,9 @@
 /* Viewport meta (se não existir) */
 
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha1/modulo-1-2.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-skills-craft/arckhe-/curso/trilha1/modulo-1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skills-craft/arckhe-/en/curso/trilha1/modulo-1-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skills-craft/arckhe-/es/curso/trilha1/modulo-1-2.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha1/modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
@@ -162,15 +163,15 @@
 <svg aria-label="Gráfico de barras da lei de potência: 60,2% das skills têm menos de 100 installs, caindo até 0,3% com mais de 100 mil" class="w-full h-auto my-6" role="img" viewbox="0 0 600 240">
 <defs>
 <filter id="g12"><fegaussianblur result="b" stddeviation="2.5"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<lineargradient id="bar12" x1="0" x2="0" y1="1" y2="0"><stop offset="0%" stop-color="#10b981"></stop><stop offset="100%" stop-color="#38bdf8"></stop></lineargradient>
+<lineargradient id="bar12" x1="0" x2="0" y1="1" y2="0"><stop offset="0%" stop-color="#10b981"></stop><stop offset="100%" stop-color="#697B93"></stop></lineargradient>
 </defs>
-<line stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" x1="50" x2="580" y1="200" y2="200"></line>
+<line stroke="#697B93" stroke-opacity="0.5" stroke-width="1" x1="50" x2="580" y1="200" y2="200"></line>
 <g filter="url(#g12)">
 <rect fill="url(#bar12)" fill-opacity="0.85" height="180" rx="4" width="80" x="60" y="20"></rect>
 <rect fill="url(#bar12)" fill-opacity="0.7" height="92" rx="4" width="80" x="160" y="108"></rect>
 <rect fill="url(#bar12)" fill-opacity="0.55" height="23" rx="4" width="80" x="260" y="177"></rect>
 <rect fill="url(#bar12)" fill-opacity="0.5" height="3" rx="2" width="80" x="360" y="197"></rect>
-<rect fill="#38bdf8" height="2" rx="2" width="80" x="460" y="199"></rect>
+<rect fill="#697B93" height="2" rx="2" width="80" x="460" y="199"></rect>
 </g>
 <g fill="#10b981" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle">
 <text x="100" y="14">60,2%</text>
@@ -179,7 +180,7 @@
 <text x="400" y="191">1,1%</text>
 <text x="500" y="193">0,3%</text>
 </g>
-<g fill="#38bdf8" font-family="sans-serif" font-size="9" text-anchor="middle">
+<g fill="#697B93" font-family="sans-serif" font-size="9" text-anchor="middle">
 <text x="100" y="216">&lt;100</text>
 <text x="200" y="216">100–999</text>
 <text x="300" y="216">1k–9,9k</text>
