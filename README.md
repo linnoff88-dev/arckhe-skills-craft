@@ -1,8 +1,8 @@
 ï»¿# Criando Agent Skills ê¢â¬â Do CatêÂ¡logo êÂ  Sua Primeira Skill
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -59,6 +59,6 @@ Feito para o portal [ARCKHÉ AI](https://ARCKHÉ AI) êÂ· 2026
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
