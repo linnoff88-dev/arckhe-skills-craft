@@ -5,7 +5,7 @@ Você (subagente) vai construir páginas HTML de UMA trilha deste curso. Siga es
 ## Identidade do curso
 - Título curto (nav/logo): `Criando Skills` · emoji `🛠️`
 - Título completo: "Criando Agent Skills — Do Catálogo à Sua Primeira Skill"
-- Footer (todas as páginas): `Criando Agent Skills · <a href="https://ARCKHÉ AI" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> · 2026 · Dados coletados do skills.sh`
+- Footer (todas as páginas): `Criando Agent Skills · <a href="https://linnoff88-dev.github.io/arckhe-ai/" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> · 2026 · Dados coletados do skills.sh`
 - Idioma: PT-BR. Tom: direto, técnico, sem encheçêo.
 
 ## Trilhas e cores (Tailwind)
@@ -105,7 +105,7 @@ Você (subagente) vai construir páginas HTML de UMA trilha deste curso. Siga es
             <span class="text-2xl">🛠️</span><span class="font-bold text-lg hidden sm:inline">Criando Skills</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-2 py-1.5 rounded-lg text-xs font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Panorama</span></a>
@@ -129,7 +129,7 @@ Você (subagente) vai construir páginas HTML de UMA trilha deste curso. Siga es
 ```html
   <footer class="border-t border-dark-600 py-8 mt-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Criando Agent Skills · <a href="https://ARCKHÉ AI" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> · 2026 · Dados coletados do skills.sh</p>
+      <p>Criando Agent Skills · <a href="https://linnoff88-dev.github.io/arckhe-ai/" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> · 2026 · Dados coletados do skills.sh</p>
     </div>
   </footer>
 ```
