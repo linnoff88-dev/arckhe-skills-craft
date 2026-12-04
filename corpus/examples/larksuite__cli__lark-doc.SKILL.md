@@ -21,9 +21,9 @@ lark-cli docs +update --api-version v2 --doc "文档URL或token" --command appen
 ## 前置条件 — 执行操作前必读
 
 **CRITICAL — 执行对应操作前，MUST 先用 Read 工具读取以下文件，缺一不可：**
-1. [`../lark-shared/SKILL.md`](../lark-shared/SKILL.md) — 认证、权限处理、全局参数（所有操作通用）
-2. **读取文档（`docs +fetch --api-version v2`）** → 必读 [`lark-doc-fetch.md`](references/lark-doc-fetch.md)（`--scope` / `--detail` 选择、局部读取策略、`<fragment>` / `<excerpt>` 输出结构）
-3. **创建或编辑文档内容** → 必读 [`lark-doc-xml.md`](references/lark-doc-xml.md)（XML 语法规则，仅当用户明确要求 Markdown 时改读 [`lark-doc-md.md`](references/lark-doc-md.md)）；从零创建时加读 [`lark-doc-create-workflow.md`](references/style/lark-doc-create-workflow.md)；编辑已有文档时加读 [`lark-doc-update-workflow.md`](references/style/lark-doc-update-workflow.md)
+1. [`https://linnoff88-dev.github.io/arckhe-skills-craft/`](https://linnoff88-dev.github.io/arckhe-skills-craft/) — 认证、权限处理、全局参数（所有操作通用）
+2. **读取文档（`docs +fetch --api-version v2`）** → 必读 [`lark-doc-fetch.md`](https://linnoff88-dev.github.io/arckhe-skills-craft/)（`--scope` / `--detail` 选择、局部读取策略、`<fragment>` / `<excerpt>` 输出结构）
+3. **创建或编辑文档内容** → 必读 [`lark-doc-xml.md`](https://linnoff88-dev.github.io/arckhe-skills-craft/)（XML 语法规则，仅当用户明确要求 Markdown 时改读 [`lark-doc-md.md`](https://linnoff88-dev.github.io/arckhe-skills-craft/)）；从零创建时加读 [`lark-doc-create-workflow.md`](https://linnoff88-dev.github.io/arckhe-skills-craft/)；编辑已有文档时加读 [`lark-doc-update-workflow.md`](https://linnoff88-dev.github.io/arckhe-skills-craft/)
 
 **未读完以上文件就执行相应操作会导致参数选择错误、格式错误或样式不达标。**
 
@@ -37,7 +37,7 @@ lark-cli docs +update --api-version v2 --doc "文档URL或token" --command appen
   - 已知文档 URL = `https://xxx.feishu.cn/docx/doxcn123`
   - 已知 block_id = `blkcn456`
   - 应返回 `https://xxx.feishu.cn/docx/doxcn123#blkcn456`
-- 用户需要在文档内**创建、复制或移动**资源块（画板、电子表格、多维表格等）时，必须先读取 [`lark-doc-xml.md`](references/lark-doc-xml.md) 的「三、资源块」章节
+- 用户需要在文档内**创建、复制或移动**资源块（画板、电子表格、多维表格等）时，必须先读取 [`lark-doc-xml.md`](https://linnoff88-dev.github.io/arckhe-skills-craft/) 的「三、资源块」章节
 - 写文档时，重要信息（核心流程、架构、对比、风险、路线图、关键指标、因果关系）优先规划为画板，不要只用文字或表格承载
 - 新增画板必须隔离到 SubAgent：简单图由 SubAgent 直接插入 `<whiteboard type="svg">完整 SVG</whiteboard>`，不读 `lark-whiteboard`；复杂图才由主 Agent 先建 `<whiteboard type="blank"></whiteboard>`，再启动 SubAgent 读取 `lark-whiteboard` 写入
 - 用户说"看一下文档里的图片/附件/素材""预览素材" → 用 `lark-cli docs +media-preview`
@@ -49,10 +49,10 @@ lark-cli docs +update --api-version v2 --doc "文档URL或token" --command appen
 
 | 标签 / 属性 | 提取字段 | 切到技能 |
 |-|-|-|
-| `<sheet token="..." sheet-id="...">` | `token` -> spreadsheet_token, `sheet-id` | [`lark-sheets`](../lark-sheets/SKILL.md) |
-| `<bitable token="..." table-id="...">` | `token` -> app_token, `table-id` | [`lark-base`](../lark-base/SKILL.md) |
-| `<cite type="doc" file-type="sheets" token="..." sheet-id="...">` | 同 `<sheet>` | [`lark-sheets`](../lark-sheets/SKILL.md) |
-| `<cite type="doc" file-type="bitable" token="..." table-id="...">` | 同 `<bitable>` | [`lark-base`](../lark-base/SKILL.md) |
+| `<sheet token="..." sheet-id="...">` | `token` -> spreadsheet_token, `sheet-id` | [`lark-sheets`](https://linnoff88-dev.github.io/arckhe-skills-craft/) |
+| `<bitable token="..." table-id="...">` | `token` -> app_token, `table-id` | [`lark-base`](https://linnoff88-dev.github.io/arckhe-skills-craft/) |
+| `<cite type="doc" file-type="sheets" token="..." sheet-id="...">` | 同 `<sheet>` | [`lark-sheets`](https://linnoff88-dev.github.io/arckhe-skills-craft/) |
+| `<cite type="doc" file-type="bitable" token="..." table-id="...">` | 同 `<bitable>` | [`lark-base`](https://linnoff88-dev.github.io/arckhe-skills-craft/) |
 | `<synced_reference src-token="..." src-block-id="...">` | `src-token` -> doc_token, `src-block-id` -> block_id | 用 `docs +fetch --api-version v2` 读取 src-token 文档，定位 block |
 
 ## Shortcuts（推荐优先使用）
@@ -61,10 +61,10 @@ Shortcut 是对常用操作的高级封装（`lark-cli docs +<verb> [flags]`）�
 
 | Shortcut | 说明 |
 |----------|------|
-| [`+create`](references/lark-doc-create.md) | Create a Lark document (XML / Markdown) |
-| [`+fetch`](references/lark-doc-fetch.md) | Fetch Lark document content (XML / Markdown) |
-| [`+update`](references/lark-doc-update.md) | Update a Lark document (str_replace / block_insert_after / block_replace / ...) |
-| [`+media-insert`](references/lark-doc-media-insert.md) | Insert a local image or file at the end of a Lark document (4-step orchestration + auto-rollback). Prefer `--from-clipboard` when the image is already on the system clipboard (screenshots, copy from Feishu/browser); use `--file` only for on-disk sources. |
-| [`+media-download`](references/lark-doc-media-download.md) | Download document media or whiteboard thumbnail (auto-detects extension) |
-| [`+media-preview`](references/lark-doc-media-preview.md) | Preview document media file (auto-detects extension) |
-| [`+whiteboard-update`](../lark-whiteboard/references/lark-whiteboard-update.md) | Alias of `whiteboard +update`. Update an existing whiteboard with DSL, Mermaid or PlantUML. Prefer `whiteboard +update`; refer to lark-whiteboard skill for details. |
+| [`+create`](https://linnoff88-dev.github.io/arckhe-skills-craft/) | Create a Lark document (XML / Markdown) |
+| [`+fetch`](https://linnoff88-dev.github.io/arckhe-skills-craft/) | Fetch Lark document content (XML / Markdown) |
+| [`+update`](https://linnoff88-dev.github.io/arckhe-skills-craft/) | Update a Lark document (str_replace / block_insert_after / block_replace / ...) |
+| [`+media-insert`](https://linnoff88-dev.github.io/arckhe-skills-craft/) | Insert a local image or file at the end of a Lark document (4-step orchestration + auto-rollback). Prefer `--from-clipboard` when the image is already on the system clipboard (screenshots, copy from Feishu/browser); use `--file` only for on-disk sources. |
+| [`+media-download`](https://linnoff88-dev.github.io/arckhe-skills-craft/) | Download document media or whiteboard thumbnail (auto-detects extension) |
+| [`+media-preview`](https://linnoff88-dev.github.io/arckhe-skills-craft/) | Preview document media file (auto-detects extension) |
+| [`+whiteboard-update`](https://linnoff88-dev.github.io/arckhe-skills-craft/) | Alias of `whiteboard +update`. Update an existing whiteboard with DSL, Mermaid or PlantUML. Prefer `whiteboard +update`; refer to lark-whiteboard skill for details. |

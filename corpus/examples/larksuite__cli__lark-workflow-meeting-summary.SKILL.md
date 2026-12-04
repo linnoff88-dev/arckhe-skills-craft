@@ -9,9 +9,9 @@ metadata:
 
 # 会议纪要汇总工作流
 
-**CRITICAL — 开始前 MUST 先用 Read 工具读取 [`../lark-shared/SKILL.md`](../lark-shared/SKILL.md)，其中包含认证、权限处理**。然后阅读 [`../lark-vc/SKILL.md`](../lark-vc/SKILL.md)，了解会议纪要相关操作。
+**CRITICAL — 开始前 MUST 先用 Read 工具读取 [`https://linnoff88-dev.github.io/arckhe-skills-craft/`](https://linnoff88-dev.github.io/arckhe-skills-craft/)，其中包含认证、权限处理**。然后阅读 [`https://linnoff88-dev.github.io/arckhe-skills-craft/`](https://linnoff88-dev.github.io/arckhe-skills-craft/)，了解会议纪要相关操作。
 
-**CRITICAL — 开始前 MUST 先用 Read 工具读取 [`../lark-vc/references/vc-domain-boundaries.md`](../lark-vc/references/vc-domain-boundaries.md)**，不读将导致命令使用、会议产物决策、领域边界职责判断错误：
+**CRITICAL — 开始前 MUST 先用 Read 工具读取 [`https://linnoff88-dev.github.io/arckhe-skills-craft/`](https://linnoff88-dev.github.io/arckhe-skills-craft/)**，不读将导致命令使用、会议产物决策、领域边界职责判断错误：
 > 1. 了解日历 & VC、会议产物 & 文档的关联关系和职责划分
 > 2. 了解会议产物（妙记和纪要）之间的关联关系，例如：**妙记和纪要产生条件相互独立**
 > 3. 了解不同会议产物的组成部分，以便根据需求决策使用哪种产物的数据
@@ -95,7 +95,7 @@ lark-cli drive metas batch_query --data '{"request_docs": [{"doc_type": "docx", 
 
 ### Step 5: 生成文档（可选，用户要求时）
 
-阅读 [`../lark-doc/SKILL.md`](../lark-doc/SKILL.md) 学习云文档技能。
+阅读 [`https://linnoff88-dev.github.io/arckhe-skills-craft/`](https://linnoff88-dev.github.io/arckhe-skills-craft/) 学习云文档技能。
 
 ```bash
 lark-cli docs +create --api-version v2 --doc-format markdown --content $'<title>会议纪要汇总 (<start> - <end>)</title>\n<内容>'
@@ -105,6 +105,6 @@ lark-cli docs +update --api-version v2 --doc "<url_or_token>" --command append -
 
 ## 参考
 
-- [lark-shared](../lark-shared/SKILL.md) — 认证、权限（必读）
-- [lark-vc](../lark-vc/SKILL.md) — `+search`、`+notes` 详细用法
-- [lark-doc](../lark-doc/SKILL.md) — `+fetch`、`+create`、`+update` 详细用法
+- [lark-shared](https://linnoff88-dev.github.io/arckhe-skills-craft/) — 认证、权限（必读）
+- [lark-vc](https://linnoff88-dev.github.io/arckhe-skills-craft/) — `+search`、`+notes` 详细用法
+- [lark-doc](https://linnoff88-dev.github.io/arckhe-skills-craft/) — `+fetch`、`+create`、`+update` 详细用法

@@ -47,7 +47,7 @@ Feito para o portal [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-skills-c
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-skills-craft/cursos/132-criando-agent-skills-do-catalogo-a-sua-primeira-skill/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-skills-craft/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-skills-craft/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-skills-craft/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-skills-craft/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-skills-craft/)
 <!-- /arckhe-backlink:v1 -->
