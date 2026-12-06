@@ -2,7 +2,7 @@
 
 # Criando Agent Skills — Do Catálogo à Sua Primeira Skill
 
-Curso **data-driven** sobre Agent Skills, no formato [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-skills-craft).
+Curso **data-driven** sobre Agent Skills, no formato [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-skills-craft/).
 Em vez de teoria solta, parte de uma **análise real de 39.366 skills** coletadas do [skills.sh](https://skills.sh).
 
 🔗 **Curso publicado:** https://linnoff88-dev.github.io/arckhe-skills-craft/
@@ -42,7 +42,7 @@ Em vez de teoria solta, parte de uma **análise real de 39.366 skills** coletada
 
 ---
 
-Feito para o portal [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-skills-craft) · 2026
+Feito para o portal [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-skills-craft/) · 2026
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
