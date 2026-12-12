@@ -33,7 +33,7 @@ metadata:
 
 以下场景不应使用本 skill：
 
-- 用户只是做认证、初始化配置、切换 `--as user/bot`、处理 scope。此时先读 `https://linnoff88-dev.github.io/arckhe-skills-craft/`。
+- 用户只是做认证、初始化配置、切换 `--as user/bot`、处理 scope。此时先读 `https://linnoff88-dev.github.io/
 - 用户只是泛化地讨论“数据分析 / 字段设计”，但并不在 Base 场景中。不要因为提到“统计 / 公式 / lookup”就误触发。
 
 ### 1.2 前置约束
